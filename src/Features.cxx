@@ -368,12 +368,10 @@ namespace Timbl {
     NumStatistics( FVBin, DBentropy );
     if ( full ){
       ChiSquareStatistics( FVBin, Targs );
-      int cnt = 0;   // count effective values in Bin
-      for ( int i=0; i < BinSize; ++i ){
-	if ( FVBin[i]->ValFreq() > 0 ){
-	  ++cnt;
-	}
-      }
+      // count effective values in Bin
+      int cnt = std::count_if( FVBin.begin(),
+			       FVBin.end(),
+			       []( auto pnt){ return pnt->ValFreq() > 0; } );
       SharedVarianceStatistics( Targs, cnt );
     }
     for ( const auto& it : FVBin ){

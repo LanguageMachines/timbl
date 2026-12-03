@@ -83,6 +83,7 @@ namespace Timbl {
     {};
     ~Targets() override;
     Targets& operator=( const Targets& );
+    Targets( const Targets& ) = delete; // forbid copies
     void init();
     TargetValue *add_value( const icu::UnicodeString&, int freq = 1 );
     TargetValue *add_value( size_t, int freq = 1 );

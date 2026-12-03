@@ -204,6 +204,7 @@ namespace Timbl {
       _feature_hash = hash;
     }
     Feature_List &operator=( const Feature_List& );
+    Feature_List( const Feature_List& ) = delete;
     ~Feature_List() override;
     void init( size_t, const std::vector<MetricType>& );
     Hash::UnicodeHash *hash() const { return _feature_hash; };
