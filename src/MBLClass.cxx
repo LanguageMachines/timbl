@@ -1,5 +1,5 @@
 /*
-  Copyright (c) 1998 - 2026
+  Copyright (c) 1998 - 2027
   ILK   - Tilburg University
   CLST  - Radboud University
   CLiPS - University of Antwerp

@@ -4,7 +4,7 @@
 
 # TiMBL: Tilburg Memory Based Learner
 
-    TiMBL 7.0 (c) CLS/ILK/CLiPS 1998 - 2026
+    TiMBL 7.0 (c) CLS/ILK/CLiPS 1998 - 2027
     Centre for Language Studies, Radboud University Nijmegen
     Induction of Linguistic Knowledge Research Group, Tilburg University and
     Centre for Dutch Language and Speech, University of Antwerp
